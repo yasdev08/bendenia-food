@@ -84,7 +84,7 @@ export async function Footer() {
         <p className="mt-2 text-xs text-cream/55">
           Site créé et maintenu par{" "}
           <a
-            href="https://yesir-design-web.vercel.app/ar"
+            href="https://yesir-design-web.vercel.app/fr/projets/bendenia-food"
             target="_blank"
             rel="noopener"
             className="font-semibold text-cream/80 underline decoration-cream/30 underline-offset-4 transition hover:text-orange hover:decoration-orange"
