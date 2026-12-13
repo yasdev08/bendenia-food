@@ -81,6 +81,17 @@ export async function Footer() {
         <p className="mt-6 text-xs text-cream/55">
           © {year} {site.name}. Tous droits réservés.
         </p>
+        <p className="mt-2 text-xs text-cream/55">
+          Site créé et maintenu par{" "}
+          <a
+            href="https://yesir-design-web.vercel.app/ar"
+            target="_blank"
+            rel="noopener"
+            className="font-semibold text-cream/80 underline decoration-cream/30 underline-offset-4 transition hover:text-orange hover:decoration-orange"
+          >
+            Yesir Design
+          </a>
+        </p>
       </div>
     </footer>
   );
